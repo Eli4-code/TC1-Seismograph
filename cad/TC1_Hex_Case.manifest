@@ -1,0 +1,10 @@
+{
+	"autodeskProduct": "Fusion360",
+	"type": "script",
+	"author": "GeoQuake Research Group",
+	"description": {
+		"": "Builds the modular hexagonal TC1 seismometer case and exports STL + STEP"
+	},
+	"supportedOS": "windows|mac",
+	"editEnabled": true
+}
